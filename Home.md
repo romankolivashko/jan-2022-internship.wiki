@@ -168,14 +168,14 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
 - [x] User is able to perform voting on movie items
 - [x] Multi-user shared web session is created, the user is able to provide access, the user is able to access shared web session with the shared key, friends are able to go through the same voting process
 - [x] Voting process should yield top pick movie selection
-- [ ] Top pick movie selection shows streaming providers with the movie ready to stream 
+- [x] Top pick movie selection shows streaming providers with the movie ready to stream 
 - [x] The web app is responsive
 
 ### Stretch Goals <a id="stretch"></a>
 - [ ] Users' progress indicator on main screen
-- [ ] Single-user mode
+- [x] Single-user mode
 - [ ] Narrowing down the selection by diff categories prior to voting
-- [ ] Option to view trailers for the top selection
+- [x] Option to view trailers for the top selection
 
 ### Super Stretch Goals <a id="stretch"></a>
 - [ ] Multi-vendor Authentication - Google, FB, Apple, etc
